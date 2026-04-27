@@ -1,0 +1,83 @@
+[
+  {
+    "userId": "69eef4fd584595b2e3d04c4e",
+    "pdfName": "1777276300423-Kannada_Article.pdf",
+    "audioUrl": "/uploads/audio-1777276305108.mp3",
+    "language": "Hindi",
+    "voice": "MALE",
+    "textPreview": "\n\nಸಕಾರಾತ್ಮಕ ಚಿಂತನೆ ಮತ್ತು ಜೀವನದ ಯಶಸ್ಸು\nಪೀಠಿಕೆ: ಜೀವನವು ಒಂದು ಸುಂದರವಾದ ಪಯಣ. ನಾವು ಜೀವನವನ್ನು ಹೇಗೆ ನೋಡುತ್ತೇ",
+    "_id": "1777276306434-zhql7muu8",
+    "createdAt": "2026-04-27T07:51:46.434Z"
+  },
+  {
+    "userId": "69eef4fd584595b2e3d04c4e",
+    "pdfName": "1777276256050-Kannada_Article.pdf",
+    "audioUrl": "/uploads/audio-1777276269441.mp3",
+    "language": "English",
+    "voice": "MALE",
+    "textPreview": "Positive thinking and success in life\r\nIntroduction: Life is a beautiful journey. How we see life\r\nA",
+    "_id": "1777276270540-bwlnoudab",
+    "createdAt": "2026-04-27T07:51:10.540Z"
+  },
+  {
+    "userId": "69ed9edc25374d06ab75f0af",
+    "pdfName": "1777186902895-Kannada_Article.pdf",
+    "audioUrl": "/uploads/audio-1777186909554.mp3",
+    "language": "English",
+    "voice": "MALE",
+    "textPreview": "Positive thinking and success in life\r\nIntroduction: Life is a beautiful journey. How we see life\r\nA",
+    "_id": "1777186915839-z44ehowpl",
+    "createdAt": "2026-04-26T07:01:55.839Z"
+  },
+  {
+    "userId": "69ed9edc25374d06ab75f0af",
+    "pdfName": "1777186090637-Kannada_Article.pdf",
+    "audioUrl": "/uploads/audio-1777186100446.mp3",
+    "language": "Kannada",
+    "voice": "MALE",
+    "textPreview": "\n\nಸಕಾರಾತ್ಮಕ ಚಿಂತನೆ ಮತ್ತು ಜೀವನದ ಯಶಸ್ಸು\nಪೀಠಿಕೆ: ಜೀವನವು ಒಂದು ಸುಂದರವಾದ ಪಯಣ. ನಾವು ಜೀವನವನ್ನು ಹೇಗೆ ನೋಡುತ್ತೇ",
+    "_id": "1777186109984-ghs42zxvf",
+    "createdAt": "2026-04-26T06:48:29.984Z"
+  },
+  {
+    "userId": "69ed9edc25374d06ab75f0af",
+    "pdfName": "1777184935721-PDF to Audio Converter.pdf",
+    "audioUrl": "/uploads/audio-1777185161903.mp3",
+    "language": "Hindi",
+    "voice": "FEMALE",
+    "textPreview": "\n\nBILURU GURUBASAVA MAHASWAMIJI INSTITUE OF TECHNOLOGY, MUDHOL\nARTIFICIAL INTELLIGENCE AND MACHINE L",
+    "_id": "1777185176788-c6er4b6gi",
+    "createdAt": "2026-04-26T06:32:56.788Z"
+  },
+  {
+    "userId": "69ed9edc25374d06ab75f0af",
+    "pdfName": "1777183428628-PDF to Audio Converter.pdf",
+    "audioUrl": "/uploads/audio-1777183685345.mp3",
+    "language": "Kannada",
+    "voice": "MALE",
+    "textPreview": "\n\nBILURU GURUBASAVA MAHASWAMIJI INSTITUE OF TECHNOLOGY, MUDHOL\nARTIFICIAL INTELLIGENCE AND MACHINE L",
+    "_id": "1777183698145-oydzyjhw9",
+    "createdAt": "2026-04-26T06:08:18.145Z"
+  },
+  {
+    "userId": "69ed9edc25374d06ab75f0af",
+    "pdfName": "1777183103624-PDF to Audio Converter.pdf",
+    "audioUrl": "/uploads/audio-1777183128959.mp3",
+    "language": "Hindi",
+    "voice": "MALE",
+    "textPreview": "\n\nBILURU GURUBASAVA MAHASWAMIJI INSTITUE OF TECHNOLOGY, MUDHOL\nARTIFICIAL INTELLIGENCE AND MACHINE L",
+    "summary": "BILURU GURUBASAVA MAHASWAMIJI INSTITUE OF TECHNOLOGY, MUDHOL ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING Academic Year 2026-27 PDF to Audio Converter Convert PDF Files into Natural Audio in Seconds  ABSTRACT A full-stack web application that converts PDF documents into natural-sounding audio files...\n\n[Note: This is a simulated summary in Hindi. To generate real translated AI summaries, please connect an AI API (like Gemini or OpenAI) in the backend.]",
+    "_id": "1777183142423-x07zrzubw",
+    "createdAt": "2026-04-26T05:59:02.423Z"
+  },
+  {
+    "userId": "69ed9edc25374d06ab75f0af",
+    "pdfName": "1777183033087-Shrijwal Dashyal .pdf",
+    "audioUrl": "/uploads/audio-1777183047293.mp3",
+    "language": "Kannada",
+    "voice": "MALE",
+    "textPreview": "\n\nCERTIFICATE \nOF COURSE COMPLETION\nTHIS CERTIFICATE IS PROUDLY PRESENTED TO\nShrijwal Dashyal \nHas p",
+    "_id": "1777183049951-ka9nvfvxt",
+    "createdAt": "2026-04-26T05:57:29.951Z"
+  }
+]
